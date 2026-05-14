@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "314373431365",
+    "project_id": "qricky-844bb",
+    "storage_bucket": "qricky-844bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314373431365:android:ea7906b9ca3da4c5e3032c",
+        "android_client_info": {
+          "package_name": "com.qrickydelivery.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQu7o7Sepuzo2CwwT9FHOmqyBIBDqqoJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314373431365:android:4a249b8443bab358e3032c",
+        "android_client_info": {
+          "package_name": "com.qrickyvendor.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQu7o7Sepuzo2CwwT9FHOmqyBIBDqqoJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
